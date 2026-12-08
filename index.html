@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jaya Dhanusha S – Portfolio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E💻%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b1226;--surface:#141d38;--ink:#eaf0ff;--muted:#a3b1d1;--line:#26345a;--blue:#7b9bff;--blue-soft:#1d2b57;--teal:#3fd4bb;--teal-soft:#10353a;--amber:#ffc656;--amber-soft:#3a2d10;--navbg:rgba(11,18,38,.92);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{color-scheme:light;--bg:#f6f8ff;--surface:#fff;--ink:#12182e;--muted:#4b587a;--line:#d5ddf2;--blue:#2457ff;--blue-soft:#e4ebff;--teal:#0d9b87;--teal-soft:#d9f5ef;--amber:#d98e00;--amber-soft:#fff1cf;--navbg:rgba(246,248,255,.92)}
+:root[data-theme="light"] .btn.pri,:root[data-theme="light"] .tabs button[aria-selected="true"]{color:#fff}
+html{scroll-behavior:smooth;scroll-padding-top:calc(86px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.65 "Source Serif 4",Georgia,serif;transition:background .3s,color .3s}
+h1,h2,h3,nav,.btn,.label{font-family:"Plus Jakarta Sans",system-ui,sans-serif}
+a{color:var(--blue)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navbg);z-index:20}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--navbg);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:1040px;margin:0 auto;padding:12px 22px;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;justify-content:space-between}
+.brand{font-weight:800;font-size:19px;color:var(--ink);text-decoration:none}
+.menu{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.menu a{font-weight:700;font-size:15px;color:var(--muted);text-decoration:none;padding:6px 12px;border-radius:8px}
+.menu a:hover,.menu a.on{background:var(--blue-soft);color:var(--blue)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+#home{text-align:center;padding:88px 0 76px;background:linear-gradient(180deg,var(--blue-soft),transparent 85%)}
+h1{font-size:clamp(34px,7vw,62px);font-weight:800;letter-spacing:-.025em;line-height:1.08;margin:0 0 16px}
+.role{font:700 clamp(19px,3.2vw,26px)/1.3 "Plus Jakarta Sans",sans-serif;color:var(--blue);margin:0;min-height:1.3em}
+.role::after{content:"|";margin-left:3px;color:var(--amber);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.tag{font:800 clamp(22px,4vw,32px)/1.25 "Plus Jakarta Sans",sans-serif;color:var(--ink);margin:18px 0 14px}
+.lead{max-width:46ch;margin:0 auto 12px;color:var(--muted);font-size:20px}
+.lead.last{margin-bottom:30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-block;font-weight:700;font-size:16px;padding:13px 24px;border-radius:10px;border:2px solid var(--blue);text-decoration:none;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.btn.pri{background:var(--blue);color:#0b1226}
+.btn.pri:hover{background:var(--amber);border-color:var(--amber);color:#1b1500}
+.btn.sec{background:transparent;color:var(--blue)}
+.btn.sec:hover{background:var(--teal);border-color:var(--teal);color:#04241f}
+.social{display:flex;gap:10px;justify-content:center;margin-top:30px;flex-wrap:wrap}
+.social a{font:700 15px "Plus Jakarta Sans",sans-serif;text-decoration:none;color:var(--ink);padding:6px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.social a:hover{background:var(--amber-soft);border-color:var(--amber)}
+section{padding:64px 0}
+h2{font-size:32px;font-weight:800;margin:0 0 8px;letter-spacing:-.015em}
+h2::after{content:"";display:block;width:56px;height:5px;border-radius:3px;background:var(--amber);margin-top:10px}
+.intro{color:var(--muted);max-width:60ch;margin:14px 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.card h3{font-size:20px;margin:0 0 6px}
+.card.b{border-top:5px solid var(--blue)}.card.t{border-top:5px solid var(--teal)}.card.a{border-top:5px solid var(--amber)}
+.meta{color:var(--muted);font-size:16px;margin:0 0 8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tags span{font:600 14px "Plus Jakarta Sans",sans-serif;background:var(--teal-soft);color:var(--ink);padding:3px 11px;border-radius:6px}
+ul{padding-left:20px;margin:8px 0 0}li{margin:6px 0}
+.row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.row span:last-child{color:var(--muted);white-space:nowrap}
+mark{background:var(--amber-soft);color:var(--ink);padding:0 4px;border-radius:4px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:10px 18px;margin:0}
+dt{font:700 16px "Plus Jakarta Sans",sans-serif}dd{margin:0;color:var(--muted)}
+.chips a{display:inline-block;margin:0 8px 8px 0;font:700 15px "Plus Jakarta Sans",sans-serif;text-decoration:none;padding:7px 14px;border-radius:8px;background:var(--blue-soft);color:var(--blue)}
+.chips a:hover{background:var(--blue);color:#fff}
+.contact a.big{display:block;font:700 20px "Plus Jakarta Sans",sans-serif;margin:6px 0;overflow-wrap:anywhere}
+footer{padding:28px 0 48px;color:var(--muted);font-size:15px;border-top:1px solid var(--line);text-align:center}
+@media (max-width:640px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}#home{padding:60px 0 56px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.role::after{animation:none}}
+
+#theme{font:700 14px "Plus Jakarta Sans",sans-serif;background:var(--amber);color:#1b1500;border:0;border-radius:8px;padding:6px 12px;cursor:pointer;margin-left:6px}
+#theme:hover{filter:brightness(1.08)}
+.btn.sm{font-size:14px;padding:7px 14px;margin:6px 0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tabs button{font:700 15px "Plus Jakarta Sans",sans-serif;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+.tabs button:hover{border-color:var(--blue);color:var(--blue)}
+.tabs button[aria-selected="true"]{background:var(--blue);border-color:var(--blue);color:#0b1226}
+.pills{display:flex;flex-wrap:wrap;gap:10px;min-height:96px}
+.pill{font:700 16px "Plus Jakarta Sans",sans-serif;padding:8px 16px;border-radius:10px;border:2px solid transparent;transition:transform .15s,border-color .15s}
+.pill:hover{transform:translateY(-3px)}
+.pill.lang{background:var(--blue-soft)}.pill.lang:hover{border-color:var(--blue)}
+.pill.web{background:var(--teal-soft)}.pill.web:hover{border-color:var(--teal)}
+.pill.core{background:var(--amber-soft)}.pill.core:hover{border-color:var(--amber)}
+.pill.tools{background:var(--blue-soft)}.pill.tools:hover{border-color:var(--blue)}
+.pill.os{background:var(--teal-soft)}.pill.os:hover{border-color:var(--teal)}
+.sub{font-size:22px;margin:36px 0 14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.stat{display:block;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--blue);border-radius:12px;padding:16px 20px;transition:transform .15s,box-shadow .15s,border-color .15s}
+.stat:nth-child(3n+2){border-left-color:var(--teal)}.stat:nth-child(3n){border-left-color:var(--amber)}
+.stat:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(36,87,255,.18);border-color:var(--blue)}
+.stat .n{display:block;font:800 36px/1.1 "Plus Jakarta Sans",sans-serif;color:var(--blue)}
+.stat span{display:block;font-weight:600}
+.stat small{display:block;color:var(--muted);font-size:14px;margin-top:4px}
+#det[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){.pill,.stat{transition:none}}
+.cl{margin:0 0 14px}.cl a{font:700 19px "Plus Jakarta Sans",sans-serif;overflow-wrap:anywhere}.cl dt{align-self:center}
+
+#prog{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;background:var(--amber);z-index:30}
+#up{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;border:0;background:var(--blue);color:#0b1226;font:800 20px "Plus Jakarta Sans",sans-serif;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s,transform .15s;z-index:15}
+:root[data-theme="light"] #up{color:#fff}
+#up.show{opacity:1;pointer-events:auto}#up:hover{transform:translateY(-3px)}
+.card[hidden]{display:none}
+.rv{opacity:0;translate:0 18px;transition:opacity .6s,translate .6s,transform .15s,box-shadow .15s,border-color .15s}
+.rv.in{opacity:1;translate:none}
+.row{border-radius:8px;transition:background .15s}.row:hover{background:var(--blue-soft)}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;translate:none;transition:none}#up{transition:none}}
+</style>
+</head>
+<body>
+<div id="prog" aria-hidden="true"></div>
+<nav><div class="bar">
+<a class="brand" href="#home">Jaya Dhanusha S</a>
+<div class="menu"><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a><button id="theme" type="button">☀️ Light</button></div>
+</div></nav>
+
+<header id="home"><div class="wrap">
+<h1>Jaya Dhanusha S</h1>
+<p class="role" id="role">Computer Science and Engineering Student</p>
+<p class="tag">Driven by curiosity, powered by code.</p>
+<p class="lead">Exploring technology, solving challenges and turning ideas into meaningful creations.</p>
+<p class="lead last">Aspiring software developer, I enjoy solving problems and building technology-driven projects.</p>
+<div class="btns">
+<a class="btn pri" href="#projects">View My Projects</a>
+</div>
+<div class="social">
+<a href="https://github.com/jayadhanushas" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a href="https://www.linkedin.com/in/jaya-dhanusha-s" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a href="https://leetcode.com/u/Jaya_Dhnausha_S" target="_blank" rel="noopener noreferrer">LeetCode</a>
+</div>
+</div></header>
+
+<main class="wrap">
+<section id="about">
+<h2>About</h2>
+<p class="intro">I’m a B.E. Computer Science and Engineering student at Sri Eshwar College of Engineering (2026–2030). I practise problem solving on coding platforms and build hardware-and-software projects.</p>
+<div class="grid">
+<div class="card b"><h3>Education</h3>
+<div class="row"><span><b>B.E. (CSE)</b><br>Sri Eshwar College of Engineering</span><span>2026–2030</span></div>
+<div class="row"><span><b>HSC · 95.2%</b><br>Orison Academy (CBSE)</span><span>2024–2026</span></div>
+<div class="row"><span><b>SSLC · 94.8%</b><br>Vivek Vidya Mandir (CBSE)</span><span>2023–2024</span></div></div>
+<div class="card t"><h3>Achievements</h3>
+<ul><li><mark>SELFE Hackathon 2026</mark>: secured top 30 position</li>
+<li><mark>Thundercode – The Array Battle</mark>: contest winner, college-level programming competition</li>
+<li><mark>School second rank</mark> overall in 12th grade</li></ul></div>
+<div class="card a"><h3>Certifications</h3>
+<div class="row"><span><b>JavaScript</b><br>Developer Certification, freeCodeCamp</span><span>Dec 2026</span></div>
+<div class="row"><span><b>Responsive Web Design</b><br>Developer Certification, freeCodeCamp</span><span>Dec 2026</span></div>
+<div class="row"><span><b>ADCA</b><br>Advanced Diploma in Computer Application, Champion One CSC</span><span>Aug 2026</span></div>
+<div class="row"><span><b>DMO</b><br>Diploma in MS Office, Champion One CSC</span><span>Aug 2026</span></div></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="tabs" id="pf" role="tablist" aria-label="Filter projects" style="margin-top:24px">
+<button role="tab" data-f="all" aria-selected="true">All</button><button role="tab" data-f="embedded" aria-selected="false">Embedded</button><button role="tab" data-f="web" aria-selected="false">Web</button>
+</div>
+<div class="card t" data-k="embedded">
+<h3>AquaSense – Smart Irrigation System</h3>
+<p class="meta">November 2026 · <a href="https://github.com/jayadhanushas/AquaSense-Smart-Irrigation" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+<div class="tags"><span>ESP32</span><span>Embedded C++</span><span>Wokwi</span></div>
+<button class="btn sec sm" id="more" type="button" aria-expanded="true">Hide details</button>
+<ul id="det">
+<li>Developed a smart irrigation system using ESP32 for automated soil moisture monitoring.</li>
+<li>Implemented dual-zone soil moisture sensing to identify and select the drier zone.</li>
+<li>Integrated automatic water pump control with flow and pressure verification.</li>
+<li>Designed an OLED display to show system status and alerts.</li>
+</ul></div>
+<div class="card b" data-k="web" style="margin-top:20px">
+<h3>Personal Portfolio Website</h3>
+<p class="meta"><a href="https://github.com/jayadhanushas/Personal-Portfolio-Website" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+<div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Claude AI</span></div>
+<ul>
+<li>Developed a personal portfolio website to showcase technical skills, projects, achievements and professional profile.</li>
+<li>Designed a responsive interface with navigation, social profile links and resume download functionality.</li>
+</ul></div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="card b" style="margin:24px 0">
+<div class="tabs" role="tablist" aria-label="Skill groups">
+<button role="tab" data-g="all" aria-selected="true">All</button><button role="tab" data-g="lang" aria-selected="false">Languages</button><button role="tab" data-g="web" aria-selected="false">Web</button><button role="tab" data-g="core" aria-selected="false">Core concepts</button><button role="tab" data-g="tools" aria-selected="false">Tools</button><button role="tab" data-g="os" aria-selected="false">Operating systems</button>
+</div>
+<div class="pills" id="pills" aria-live="polite"></div></div>
+<h3 class="sub">Coding profiles</h3>
+<div class="stats">
+<a class="stat" href="https://leetcode.com/u/Jaya_Dhnausha_S" target="_blank" rel="noopener noreferrer"><b class="n" data-n="160" data-s="+">160+</b><span>LeetCode problems solved</span><small>Rating 1,420 · max streak 37 · global rank 1,116,074</small></a>
+<a class="stat" href="https://www.hackerrank.com/profile/itzjayadhanushas" target="_blank" rel="noopener noreferrer"><b class="n" data-n="4" data-s=" stars">4 stars</b><span>HackerRank in C++</span></a>
+<a class="stat" href="https://www.skillrack.com/profile/587115/3f993031f50f414e18d56fb56afdeec7c0063b0f" target="_blank" rel="noopener noreferrer"><b class="n" data-n="80" data-s="+">80+</b><span>SkillRack problems solved</span><small>Rank 160345</small></a>
+<a class="stat" href="https://www.codechef.com/users/jayadhanushas" target="_blank" rel="noopener noreferrer"><b class="n" data-n="50" data-s="+">50+</b><span>CodeChef problems solved</span><small>Bronze badge</small></a>
+<a class="stat" href="https://www.geeksforgeeks.org/profile/jayadhanushas" target="_blank" rel="noopener noreferrer"><b class="n" data-n="15" data-s="+">15+</b><span>GeeksforGeeks problems solved</span><small>Institute rank 1005</small></a>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+<p class="intro">Open to opportunities to learn and build. Email is the quickest way to reach me.</p>
+<dl class="cl">
+<dt>Email</dt><dd><a href="mailto:jayadhanusha.s2026cse@sece.ac.in">jayadhanusha.s2026cse@sece.ac.in</a></dd>
+<dt>GitHub</dt><dd><a href="https://github.com/jayadhanushas" target="_blank" rel="noopener noreferrer">jayadhanushas</a></dd>
+<dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/jaya-dhanusha-s" target="_blank" rel="noopener noreferrer">jaya-dhanusha-s</a></dd>
+</dl>
+<button class="btn sec sm" id="copy" type="button">Copy email address</button>
+</section>
+</main>
+<footer>© Jaya Dhanusha S</footer>
+<button id="up" type="button" aria-label="Back to top">↑</button>
+
+<script>
+(function(){
+var links=[].slice.call(document.querySelectorAll('.menu a'));
+var secs=['home','about','projects','skills','contact'].map(function(i){return document.getElementById(i)});
+if('IntersectionObserver' in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-40% 0px -55% 0px'});
+ secs.forEach(function(s){io.observe(s)});
+}
+var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+var root=document.documentElement,tb=document.getElementById('theme');
+function setT(t){root.dataset.theme=t;tb.textContent=t==='light'?'🌙 Dark':'☀️ Light';tb.setAttribute('aria-label','Switch to '+(t==='light'?'dark':'light')+' theme');try{localStorage.setItem('theme',t)}catch(e){}}
+var st='dark';try{st=localStorage.getItem('theme')||'dark'}catch(e){}
+setT(st==='light'?'light':'dark');
+tb.addEventListener('click',function(){setT(root.dataset.theme==='light'?'dark':'light')});
+
+var G={lang:['C','C++','Python','Java'],web:['HTML5','CSS3','JavaScript'],core:['Data Structures and Algorithms (Beginner)','Object-Oriented Programming (OOP)','Problem Solving'],tools:['Git','GitHub','VS Code','Figma'],os:['Linux','Windows']};
+var pills=document.getElementById('pills'),tabs=[].slice.call(document.querySelectorAll('#skills .tabs button'));
+function show(g){pills.textContent='';(g==='all'?Object.keys(G):[g]).forEach(function(k){G[k].forEach(function(x){var s=document.createElement('span');s.className='pill '+k;s.textContent=x;pills.appendChild(s)})});tabs.forEach(function(b){b.setAttribute('aria-selected',String(b.dataset.g===g))})}
+tabs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.g)})});show('all');
+
+var pf=[].slice.call(document.querySelectorAll('#pf button')),pc=[].slice.call(document.querySelectorAll('[data-k]'));
+pf.forEach(function(b){b.addEventListener('click',function(){pf.forEach(function(x){x.setAttribute('aria-selected',String(x===b))});pc.forEach(function(c){c.hidden=!(b.dataset.f==='all'||c.dataset.k===b.dataset.f)})})});
+
+var more=document.getElementById('more'),det=document.getElementById('det');
+more.addEventListener('click',function(){var h=det.hidden=!det.hidden;more.textContent=h?'Show details':'Hide details';more.setAttribute('aria-expanded',String(!h))});
+var cp=document.getElementById('copy');
+cp.addEventListener('click',function(){var m='jayadhanusha.s2026cse@sece.ac.in';function ok(){cp.textContent='Copied';setTimeout(function(){cp.textContent='Copy email address'},1800)}try{navigator.clipboard.writeText(m).then(ok,function(){cp.textContent=m})}catch(e){cp.textContent=m}});
+
+var ns=[].slice.call(document.querySelectorAll('.n'));
+function count(el){var n=+el.dataset.n,s=el.dataset.s,t0=null;function f(ts){t0=t0||ts;var p=Math.min((ts-t0)/900,1);el.textContent=Math.round(n*p)+(p<1?'':s);if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+if('IntersectionObserver' in window&&!calm){var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){count(e.target);io2.unobserve(e.target)}})},{threshold:.6});ns.forEach(function(n){io2.observe(n)})}
+
+var rt=document.getElementById('role'),P=['Computer Science and Engineering Student','A

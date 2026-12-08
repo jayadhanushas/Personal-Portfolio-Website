@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#060906">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jaya Dhanusha S – Portfolio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E💻%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@500;600;700&family=Exo+2:wght@400;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#060906;--surface:#0f150f;--ink:#eaf6ec;--muted:#9db5a1;--line:#203524;--blue:#4ff08a;--blue-soft:#0e2a18;--teal:#22b85a;--teal-soft:#0c2a15;--amber:#ff4d5d;--amber-soft:#3a1217;--onb:#03150a;--ont:#03150a;--ona:#1a0206;--glow:rgba(79,240,138,.18);--navbg:rgba(6,9,6,.92);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(86px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.65 "Exo 2",Georgia,serif;transition:background .3s,color .3s}
+h1,h2,h3,nav,.btn,.label{font-family:Rajdhani,system-ui,sans-serif}
+a{color:var(--blue)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navbg);z-index:20}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--navbg);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:1040px;margin:0 auto;padding:12px 22px;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;justify-content:space-between}
+.brand{font-weight:800;font-size:19px;color:var(--ink);text-decoration:none}
+.menu{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.menu a{font-weight:700;font-size:15px;color:var(--muted);text-decoration:none;padding:6px 12px;border-radius:8px}
+.menu a:hover,.menu a.on{background:var(--blue-soft);color:var(--blue)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+#home{text-align:center;padding:88px 0 76px;background:linear-gradient(180deg,var(--blue-soft),transparent 85%)}
+h1{font-size:clamp(34px,7vw,62px);font-weight:800;letter-spacing:-.025em;line-height:1.08;margin:0 0 16px}
+.role{font:700 clamp(19px,3.2vw,26px)/1.3 Rajdhani,sans-serif;color:var(--blue);margin:0;min-height:1.3em}
+.tag{font:800 clamp(22px,4vw,32px)/1.25 Rajdhani,sans-serif;color:var(--ink);margin:18px 0 14px}
+.lead{max-width:46ch;margin:0 auto 12px;color:var(--muted);font-size:20px}
+.lead.last{margin-bottom:30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-block;font-weight:700;font-size:16px;padding:13px 24px;border-radius:10px;border:2px solid var(--blue);text-decoration:none;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.btn.pri{background:var(--blue);color:var(--onb)}
+.btn.pri:hover{background:var(--amber);border-color:var(--amber);color:var(--ona)}
+.btn.sec{background:transparent;color:var(--blue)}
+.btn.sec:hover{background:var(--teal);border-color:var(--teal);color:var(--ont)}
+.social{display:flex;gap:10px;justify-content:center;margin-top:30px;flex-wrap:wrap}
+.social a{font:700 15px Rajdhani,sans-serif;text-decoration:none;color:var(--ink);padding:6px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.social a:hover{background:var(--amber-soft);border-color:var(--amber)}
+section{padding:64px 0}
+h2{font-size:32px;font-weight:800;margin:0 0 8px;letter-spacing:-.015em}
+h2::after{content:"";display:block;width:56px;height:5px;border-radius:3px;background:var(--amber);margin-top:10px}
+.intro{color:var(--muted);max-width:60ch;margin:14px 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.card h3{font-size:20px;margin:0 0 6px}
+.card.b{border-top:5px solid var(--blue)}.card.t{border-top:5px solid var(--teal)}.card.a{border-top:5px solid var(--amber)}
+.meta{color:var(--muted);font-size:16px;margin:0 0 8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tags span{font:600 14px Rajdhani,sans-serif;background:var(--teal-soft);color:var(--ink);padding:3px 11px;border-radius:6px}
+ul{padding-left:20px;margin:8px 0 0}li{margin:6px 0}
+.row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.row span:last-child{color:var(--muted);white-space:nowrap}
+mark{background:var(--amber-soft);color:var(--ink);padding:0 4px;border-radius:4px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:10px 18px;margin:0}
+dt{font:700 16px Rajdhani,sans-serif}dd{margin:0;color:var(--muted)}
+.chips a{display:inline-block;margin:0 8px 8px 0;font:700 15px Rajdhani,sans-serif;text-decoration:none;padding:7px 14px;border-radius:8px;background:var(--blue-soft);color:var(--blue)}
+.chips a:hover{background:var(--blue);color:var(--onb)}
+.contact a.big{display:block;font:700 20px Rajdhani,sans-serif;margin:6px 0;overflow-wrap:anywhere}
+footer{padding:28px 0 48px;color:var(--muted);font-size:15px;border-top:1px solid var(--line);text-align:center}
+@media (max-width:640px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}#home{padding:60px 0 56px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+.btn.sm{font-size:14px;padding:7px 14px;margin:6px 0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tabs button{font:700 15px Rajdhani,sans-serif;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+.tabs button:hover{border-color:var(--blue);color:var(--blue)}
+.tabs button[aria-selected="true"]{background:var(--blue);border-color:var(--blue);color:var(--onb)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;min-height:96px}
+.pill{font:700 16px Rajdhani,sans-serif;padding:8px 16px;border-radius:10px;border:2px solid transparent;transition:transform .15s,border-color .15s}
+.pill:hover{transform:translateY(-3px)}
+.pill.lang{background:var(--blue-soft)}.pill.lang:hover{border-color:var(--blue)}
+.pill.web{background:var(--teal-soft)}.pill.web:hover{border-color:var(--teal)}
+.pill.core{background:var(--amber-soft)}.pill.core:hover{border-color:var(--amber)}
+.pill.tools{background:var(--blue-soft)}.pill.tools:hover{border-color:var(--blue)}
+.pill.os{background:var(--teal-soft)}.pill.os:hover{border-color:var(--teal)}
+.sub{font-size:22px;margin:36px 0 14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.stat{display:block;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--blue);border-radius:12px;padding:16px 20px;transition:transform .15s,box-shadow .15s,border-color .15s}
+.stat:nth-child(3n+2){border-left-color:var(--teal)}.stat:nth-child(3n){border-left-color:var(--amber)}
+.stat:hover{transform:translateY(-4px);box-shadow:0 10px 24px var(--glow);border-color:var(--blue)}
+.stat .n{display:block;font:800 36px/1.1 Rajdhani,sans-serif;color:var(--blue)}
+.stat span{display:block;font-weight:600}
+.stat small{display:block;color:var(--muted);font-size:14px;margin-top:4px}
+#det[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){.pill,.stat{transition:none}}
+.vf{display:inline-block;margin-top:4px;font:700 14px Rajdhani,sans-serif;text-decoration:none;color:var(--blue);border:1px solid var(--line);border-radius:999px;padding:2px 12px}
+.vf:hover{background:var(--blue);border-color:var(--blue);color:var(--onb)}
+.cl{margin:0 0 14px}.cl a{font:700 19px Rajdhani,sans-serif;overflow-wrap:anywhere}.cl dt{align-self:center}
+
+#prog{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;background:var(--amber);z-index:30}
+#up{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;border:0;background:var(--blue);color:var(--onb);font:800 20px Rajdhani,sans-serif;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s,transform .15s;z-index:15}
+#up.show{opacity:1;pointer-events:auto}#up:hover{transform:translateY(-3px)}
+.card[hidden]{display:none}
+.rv{opacity:0;translate:0 18px;transition:opacity .6s,translate .6s,transform .15s,box-shadow .15s,border-color .15s}
+.rv.in{opacity:1;translate:none}
+.row{border-radius:8px;transition:background .15s}.row:hover{background:var(--blue-soft)}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;translate:none;transition:none}#up{transition:none}}
+
+/* ===== Terminal / circuit-board look (red · green · black) ===== */
+::selection{background:var(--amber);color:#fff}
+body{font-family:"Exo 2",system-ui,sans-serif;background-image:linear-gradient(rgba(79,240,138,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(79,240,138,.055) 1px,transparent 1px);background-size:38px 38px;background-attachment:fixed}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;background:repeating-linear-gradient(0deg,rgba(0,0,0,.14) 0 1px,transparent 1px 3px)}
+h1,h2,.brand,.stat .n{font-family:Orbitron,Rajdhani,sans-serif}
+.ic{width:1.05em;height:1.05em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+h2 .ic,.sub .ic,.card h3 .ic{stroke:var(--amber);margin-right:.5em;vertical-align:-.14em}
+nav::after{content:"";display:block;height:4px;background:repeating-linear-gradient(135deg,var(--blue) 0 6px,#000 6px 12px)}
+.brand{font-size:16px;letter-spacing:.08em;text-transform:uppercase}
+.brand::before{content:"</>";color:var(--amber);margin-right:8px;font-family:"Share Tech Mono",monospace}
+.menu a{display:inline-flex;align-items:center;gap:6px;font-family:Rajdhani,sans-serif;font-size:17px;letter-spacing:.07em;text-transform:uppercase;border-radius:2px}
+.menu a:hover,.menu a.on{box-shadow:inset 0 -2px 0 var(--amber)}
+#home{background:radial-gradient(ellipse 60% 70% at 50% 0%,rgba(255,77,93,.17),transparent 70%),radial-gradient(ellipse 50% 60% at 15% 100%,rgba(79,240,138,.14),transparent 70%);border-bottom:1px solid var(--line)}
+h1{font-size:clamp(25px,6vw,54px);font-weight:800;letter-spacing:.03em;text-transform:uppercase;text-shadow:0 0 22px rgba(79,240,138,.45)}
+.role{font-family:"Share Tech Mono",monospace;font-weight:400;letter-spacing:.04em}
+.role::before{content:"> ";color:var(--amber)}
+.tag{font-family:Rajdhani,sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.btn{font-family:Rajdhani,sans-serif;font-size:18px;letter-spacing:.1em;text-transform:uppercase;border-radius:2px;transition:background .15s,color .15s,border-color .15s,box-shadow .15s,transform .15s}
+.btn.sm{font-size:16px}
+.btn.pri{box-shadow:5px 5px 0 var(--amber)}
+.btn.pri:hover{box-shadow:2px 2px 0 var(--blue);transform:translate(3px,3px)}
+.social a{display:inline-flex;align-items:center;gap:8px;border-radius:2px;font-family:"Share Tech Mono",monospace;font-weight:400;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--blue)}
+.social a .ic{stroke:var(--blue)}
+.social a:hover{border-color:var(--amber)}
+.social a:hover .ic{stroke:var(--amber)}
+h2{font-size:clamp(22px,4.6vw,30px);letter-spacing:.08em;text-transform:uppercase}
+h2::after{width:96px;height:4px;border-radius:0;background:linear-gradient(90deg,var(--blue) 0 65%,var(--amber) 65% 82%,transparent 82% 90%,var(--blue) 90%)}
+section+section{border-top:1px dashed var(--line)}
+.card,.stat{position:relative;border-radius:2px;border:1px solid var(--line);background-image:linear-gradient(180deg,rgba(79,240,138,.05),transparent 40%)}
+.stat{border-left-width:5px}
+.card.b,.card.t,.card.a{border-top:1px solid var(--line)}
+.card::before,.card::after{content:"";position:absolute;width:18px;height:18px;pointer-events:none}
+.card::before{top:-1px;left:-1px;border-top:3px solid var(--blue);border-left:3px solid var(--blue)}
+.card::after{bottom:-1px;right:-1px;border-bottom:3px solid var(--amber);border-right:3px solid var(--amber)}
+.card.t::before{border-top-color:var(--teal);border-left-color:var(--teal)}
+.card h3{font-family:Rajdhani,sans-serif;font-size:22px;letter-spacing:.05em;text-transform:uppercase}
+.sub{font-family:Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.meta,.stat small,.vf,.tags span,.pill,.tabs button{font-family:"Share Tech Mono",monospace;font-weight:400}
+.tags span{border-radius:2px;border:1px solid var(--teal)}
+.tabs button{border-radius:2px;border-width:1px;letter-spacing:.05em;text-transform:uppercase}
+.tabs button[aria-selected="true"]{box-shadow:3px 3px 0 var(--amber)}
+.pill{font-size:15px;border-radius:2px;border:1px solid var(--line);border-left:4px solid var(--blue)}
+.pill.web,.pill.os{border-left-color:var(--teal)}
+.pill.core{border-left-color:var(--amber)}
+.stat .n{font-size:30px;text-shadow:0 0 14px rgba(79,240,138,.4)}
+.stat span{font-family:Rajdhani,sans-serif;font-size:19px;letter-spacing:.04em}
+dt{text-transform:uppercase;letter-spacing:.08em;color:var(--blue)}
+mark{border-bottom:2px solid var(--amber)}
+.vf{border-radius:2px;border-color:var(--teal);letter-spacing:.05em;text-transform:uppercase}
+#prog{height:4px;background:linear-gradient(90deg,var(--blue),var(--amber))}
+#up{border-radius:2px;box-shadow:3px 3px 0 var(--amber)}
+footer{font-family:"Share Tech Mono",monospace;letter-spacing:.06em;background:repeating-linear-gradient(135deg,transparent 0 10px,rgba(79,240,138,.04) 10px 20px)}
+@media (max-width:640px){.menu a .ic{display:none}.menu a{font-size:16px;padding:6px 9px}}
+@media (prefers-reduced-motion:reduce){.btn,.btn.pri:hover{transition:none;transform:none}}
+</style>
+</head>
+<body>
+<div id="prog" aria-hidden="true"></div>
+<nav><div class="bar">
+<a class="brand" href="#home">Jaya Dhanusha S</a>
+<div class="menu"><a href="#home"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Home</a><a href="#about"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>About</a><a href="#projects"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>Projects</a><a href="#skills"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>Skills</a><a href="#contact"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22 6 12 13 2 6"/></svg>Contact</a></div>
+</div></nav>
+
+<header id="home"><div class="wrap">
+<h1>Jaya Dhanusha S</h1>
+<p class="role" id="role">Computer Science and Engineering Student</p>
+<p class="tag">Driven by curiosity, powered by code.</p>
+<p class="lead">Exploring technology, solving challenges and turning ideas into meaningful creations.</p>
+<p class="lead last">Aspiring software developer, I enjoy solving problems and building technology-driven projects.</p>
+<div class="btns">
+<a class="btn pri" href="#projects">View My Projects</a>
+</div>
+<div class="social">
+<a href="https://github.com/jayadhanushas" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg>GitHub</a>
+<a href="https://www.linkedin.com/in/jaya-dhanusha-s" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a>
+<a href="https://leetcode.com/u/Jaya_Dhnausha_S" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="8 6 2 12 8 18"/><polyline points="16 6 22 12 16 18"/></svg>LeetCode</a>
+</div>
+</div></header>
+
+<main class="wrap">
+<section id="about">
+<h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>About</h2>
+<p class="intro">I’m a B.E. Computer Science and Engineering student at Sri Eshwar College of Engineering (2026–2030). I practise problem solving on coding platforms and build hardware-and-software projects.</p>
+<div class="grid">
+<div class="card b"><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Education</h3>
+<div class="row"><span><b>B.E. (CSE)</b><br>Sri Eshwar College of Engineering</span><span>2026–2030</span></div>
+<div class="row"><span><b>HSC · 95.2%</b><br>Orison Academy (CBSE)</span><span>2024–2026</span></div>
+<div class="row"><span><b>SSLC · 94.8%</b><br>Vivek Vidya Mandir (CBSE)</span><span>2023–2024</span></div></div>
+<div class="card t"><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>Achievements</h3>
+<ul><li><mark>SELFE Hackathon 2026</mark>: secured top 30 position</li>
+<li><mark>Thundercode – The Array Battle</mark>: contest winner, college-level programming competition</li>
+<li><mark>School second rank</mark> overall in 12th grade</li></ul></div>
+<div class="card a"><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Certifications</h3>
+<div class="row"><span><b>JavaScript</b><br>Developer Certification, freeCodeCamp<br><a class="vf" href="https://freecodecamp.org/certification/jaya-dhanusha-s/javascript-v9" target="_blank" rel="noopener noreferrer" aria-label="Verify JavaScript certificate">Verify ↗</a></span><span>Dec 2026</span></div>
+<div class="row"><span><b>Responsive Web Design</b><br>Developer Certification, freeCodeCamp<br><a class="vf" href="https://freecodecamp.org/certification/jaya-dhanusha-s/responsive-web-design-v9" target="_blank" rel="noopener noreferrer" aria-label="Verify Responsive Web Design certificate">Verify ↗</a></span><span>Dec 2026</span></div>
+<div class="row"><span><b>ADCA</b><br>Advanced Diploma in Computer Application, Champion One CSC<br><a class="vf" href="https://drive.google.com/file/d/13kdZ1WMm2M1o6ibxlbg30pwR_BeLqGYa/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" aria-label="Verify ADCA certificate">Verify ↗</a></span><span>Aug 2026</span></div>
+<div class="row"><span><b>DMO</b><br>Diploma in MS Office, Champion One CSC<br><a class="vf" href="https://drive.google.com/file/d/1MM547h6YNFNWD-VnfsrSODwTQA_FXJQv/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" aria-label="Verify DMO certificate">Verify ↗</a></span><span>Aug 2026</span></div></div>
+</div>
+</section>
+
+<section id="projects">
+<h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>Projects</h2>
+<div class="tabs" id="pf" role="tablist" aria-label="Filter projects" style="margin-top:24px">
+<button role="tab" data-f="all" aria-selected="true">All</button><button role="tab" data-f="embedded" aria-selected="false">Embedded</button><button role="tab" data-f="web" aria-selected="false">Web</button>
+</div>
+<div class="card t" data-k="embedded">
+<h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>AquaSense – Smart Irrigation System</h3>
+<p class="meta">November 2026 · <a href="https://github.com/jayadhanushas/AquaSense-Smart-Irrigation" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+<div class="tags"><span>ESP32</span><span>Embedded C++</span><span>Wokwi</span></div>
+<button class="btn sec sm" id="more" type="button" aria-expanded="true">Hide details</button>
+<ul id="det">
+<li>Developed a smart irrigation system using ESP32 for automated soil moisture monitoring.</li>
+<li>Implemented dual-zone soil moisture sensing to identify and select the drier zone.</li>
+<li>Integrated automatic water pump control with flow and pressure verification.</li>
+<li>Designed an OLED display to show system status and alerts.</li>
+</ul></div>
+<div class="card b" data-k="web" style="margin-top:20px">
+<h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="8 6 2 12 8 18"/><polyline points="16 6 22 12 16 18"/></svg>Personal Portfolio Website</h3>
+<p class="meta"><a href="https://github.com/jayadhanushas/Personal-Portfolio-Website" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+<div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Claude AI</span></div>
+<ul>
+<li>Developed a personal portfolio website to showcase technical skills, projects, achievements and professional profile.</li>
+<li>Designed a responsive interface with navigation, social profile links and resume download functionality.</li>
+</ul></div>
+</section>
+
+<section id="skills">
+<h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>Skills</h2>
+<div class="card b" style="margin:24px 0">
+<div class="tabs" role="tablist" aria-label="Skill groups">
+<button role="tab" data-g="all" aria-selected="true">All</button><button role="tab" data-g="lang" aria-selected="false">Languages</button><button role="tab" data-g="web" aria-selected="false">Web</button><button role="tab" data-g="core" aria-selected="false">Core concepts</button><button role="tab" data-g="tools" aria-selected="false">Tools</button><button role="tab" data-g="os" aria-selected="false">Operating systems</button>
+</div>
+<div class="pills" id="pills" aria-live="polite"></div></div>
+<h3 class="sub"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>Coding profiles</h3>
+<div class="stats">
+<a class="stat" href="https://leetcode.com/u/Jaya_Dhnausha_S" target="_blank" rel="noopener noreferrer"><b class="n" data-n="160" data-s="+">160+</b><span>LeetCode problems solved</span><small>Rating 1,420 · max streak 37 · global rank 1,116,074</small></a>
+<a class="stat" href="https://www.hackerrank.com/profile/itzjayadhanushas" target="_blank" rel="noopener noreferrer"><b class="n" data-n="4" data-s=" stars">4 stars</b><span>HackerRank in C++</span></a>
+<a class="stat" href="https://www.skillrack.com/profile/587115/3f993031f50f414e18d56fb56afdeec7c0063b0f" target="_blank" rel="noopener noreferrer"><b class="n" data-n="80" data-s="+">80+</b><span>SkillRack problems solved</span><small>Rank 160345</small></a>
+<a class="stat" href="https://www.codechef.com/users/jayadhanushas" target="_blank" rel="noopener noreferrer"><b class="n" data-n="50" data-s="+">50+</b><span>CodeChef problems solved</span><small>Bronze badge</small></a>
+<a class="stat" href="https://www.geeksforgeeks.org/profile/jayadhanushas" target="_blank" rel="noopener noreferrer"><b class="n" data-n="15" data-s="+">15+</b><span>GeeksforGeeks problems solved</span><small>Institute rank 1005</small></a>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22 6 12 13 2 6"/></svg>Contact</h2>
+<p class="intro">Open to opportunities to learn and build. Email is the quickest way to reach me.</p>
+<dl class="cl">
+<dt><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22 6 12 13 2 6"/></svg>Email</dt><dd><a href="mailto:jayadhanusha.s2026cse@sece.ac.in">jayadhanusha.s2026cse@sece.ac.in</a></dd>
+</dl>
+<button class="btn sec sm" id="copy" type="button">Copy email address</button>
+</section>
+</main>
+<footer>© Jaya Dhanusha S</footer>
+<button id="up" type="button" aria-label="Back to top">↑</button>
+
+<script>
+(function(){
+var links=[].slice.call(document.querySelectorAll('.menu a'));
+var secs=['home','about','projects','skills','contact'].map(function(i){return document.getElementById(i)});
+if('IntersectionObserver' in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-40% 0px -55% 0px'});
+ secs.forEach(function(s){io.observe(s)});
+}
+var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+var root=document.documentElement;
+
+var G={lang:['C','C++','Python','Java'],web:['HTML5','CSS3','JavaScript'],core:['Data Structures and Algorithms (Beginner)','Object-Oriented Programming (OOP)','Problem Solving'],tools:['Git','GitHub','VS Code','Figma'],os:['Linux','Windows']};
+var pills=document.getElementById('pills'),tabs=[].slice.call(document.querySelectorAll('#skills .tabs button'));
+function show(g){pills.textContent='';(g==='all'?Object.keys(G):[g]).forEach(function(k){G[k].forEach(function(x){var s=document.createElement('span');s.className='pill '+k;s.textContent=x;pills.appendChild(s)})});tabs.forEach(function(b){b.setAttribute('aria-selected',String(b.dataset.g===g))})}
+tabs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.g)})});show('all');
+
+var pf=[].slice.call(document.querySelectorAll('#pf button')),pc=[].slice.call(document.querySelectorAll('[data-k]'));
+pf.forEach(function(b){b.addEventListener('click',function(){pf.forEach(function(x){x.setAttribute('aria-selected',String(x===b))});pc.forEach(function(c){c.hidden=!(b.dataset.f==='all'||c.dataset.k===b.dataset.f)})})});
+
+var more=document.getElementById('more'),det=document.getElementById('det');
+more.addEventListener('click',function(){var h=det.hidden=!det.hidden;more.textContent=h?'Show details':'Hide details';more.setAttribute('aria-expanded',String(!h))});
+var cp=document.getElementById('copy');
+cp.addEventListener('click',function(){var m='jayadhanusha.s2026cse@sece.ac.in';function ok(){cp.textContent='Copied';setTimeout(function(){cp.textContent='Copy email address'},1800)}try{navigator.clipboard.writeText(m).then(ok,function(){cp.textContent=m})}catch(e){cp.textContent=m}});
+
+var ns=[].slice.call(document.querySelectorAll('.n'));
+function count(el){var n=+el.dataset.n,s=el.dataset.s,t0=null;function f(ts){t0=t0||ts;var p=Math.min((ts-t0)/900,1);el.textContent=Math.round(n*p)+(p<1?'':s);if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+if('IntersectionObserver' in window&&!calm){var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){count(e.target);io2.unobserve(e.target)}})},{threshold:.6});ns.forEach(function(n){io2.observe(n)})}
+
+
+if('IntersectionObserver' in window&&!calm){var io3=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io3.unobserve(e.target)}})},{threshold:.12});
+ [].slice.call(document.querySelectorAll('.card,.stat')).forEach(function(el){el.classList.add('rv');io3.observe(el)})}
+
+var prog=document.getElementById('prog'),up=document.getElementById('up');
+function onScroll(){var h=root.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';up.classList.toggle('show',scrollY>600)}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+up.addEventListener('click',function(){scrollTo({top:0,behavior:calm?'auto':'smooth'})});
+})();
+</script>
+</body>
+</html>
